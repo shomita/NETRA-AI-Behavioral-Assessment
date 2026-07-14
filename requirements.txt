@@ -1,0 +1,9 @@
+streamlit
+streamlit-mic-recorder
+faster-whisper
+openai
+librosa
+soundfile
+numpy
+pandas
+praat-parselmouth
